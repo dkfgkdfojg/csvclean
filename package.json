@@ -1,0 +1,28 @@
+{
+  "name": "csvclean",
+  "version": "0.1.0",
+  "description": "CLI и библиотека для чистки CSV с прайсами и контактами. Только стандартная библиотека Node.js.",
+  "type": "module",
+  "bin": {
+    "csvclean": "./bin/csvclean.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "SECURITY.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "test:coverage": "node --test --experimental-test-coverage"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "private": true
+}
